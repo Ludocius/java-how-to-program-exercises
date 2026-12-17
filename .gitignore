@@ -43,6 +43,3 @@ bin/
 
 ### Mac OS ###
 .DS_Store
-
-# Claude Code's per-user permission rules can hold credentials typed into commands: never commit them
-**/.claude/settings.local.json*
