@@ -1,0 +1,7 @@
+rootProject.name = 'java-how-to-program-exercises'
+
+// Every chapterNN directory in the root is a module, e.g. chapter01, chapter02
+rootDir.listFiles()
+        .findAll { it.directory && it.name ==~ /chapter\d{2}/ }
+        .sort { it.name }
+        .each { include it.name }
